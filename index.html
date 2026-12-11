@@ -12,8 +12,8 @@
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    <script src="portal_ppto_data.js?v=1796134616"></script>
-    <script src="portal_comments_data.js?v=1796134616"></script>
+    <script src="portal_ppto_data.js?v=1797000152"></script>
+    <script src="portal_comments_data.js?v=1797000152"></script>
     <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 
     <style>
@@ -1209,7 +1209,7 @@
                 <span class="master-brand-logo">APPARKA</span>
                 <div class="master-brand-titles">
                     <h1>Portal Gerencial Consolidado de Operaciones</h1>
-                    <p id="portalSubheader">Gerencia General & Directorio · Información oficial consolidada al 30 de Noviembre 2026</p>
+                    <p id="portalSubheader">Gerencia General & Directorio · Información oficial consolidada al 10 de Diciembre 2026</p>
                 </div>
             </div>
 
@@ -1272,7 +1272,8 @@
                     <div class="filter-group">
                         <label class="filter-label" for="selMes">Mes:</label>
                         <select id="selMes" class="filter-select" onchange="onMesChange()">
-                            <option value="11" selected>Noviembre 2026</option>
+                            <option value="12" selected>Diciembre 2026</option>
+<option value="11" >Noviembre 2026</option>
 <option value="10" >Octubre 2026</option>
 <option value="9" >Setiembre 2026</option>
 <option value="8" >Agosto 2026</option>
@@ -4654,7 +4655,7 @@
                         <td class="text-right">6.2%</td>
                         <td class="text-right">93.8%</td>
                         <td class="text-center">08 - 09</td>
-                        <td class="text-center">14 - 15</td>
+                        <td class="text-center">13 - 14</td>
                     </tr>
         
                     <tr style="background: #f3e8ff; font-weight: 900; border-top: 1.5px solid #1B1462;">
@@ -16025,7 +16026,7 @@
                         <td class="text-right bold">S/ 0.82</td>
                         <td class="text-right">18.4%</td>
                         <td class="text-right">81.6%</td>
-                        <td class="text-center">12 - 13</td>
+                        <td class="text-center">15 - 16</td>
                         <td class="text-center">14 - 15</td>
                     </tr>
         
@@ -93744,7 +93745,7 @@
             if (typeof applyAllFilters === 'function') {
                 applyAllFilters();
             }
-            const curM = (typeof currentAuditMonth !== 'undefined') ? currentAuditMonth : '11';
+            const curM = (typeof currentAuditMonth !== 'undefined') ? currentAuditMonth : '12';
             if (typeof switchViewMonth === 'function') {
                 switchViewMonth('comments', curM);
             }
@@ -94477,7 +94478,7 @@
 
         function exportAuditToExcel() {
             const wb = XLSX.utils.book_new();
-            const curM = (typeof currentAuditMonth !== 'undefined') ? currentAuditMonth : '11';
+            const curM = (typeof currentAuditMonth !== 'undefined') ? currentAuditMonth : '12';
             const curWrapper = document.getElementById('auditMonthWrapper_' + curM) || document.getElementById('sectionAudit');
             const zoneTables = curWrapper.querySelectorAll('table.report-table');
             zoneTables.forEach((tbl, idx) => {
